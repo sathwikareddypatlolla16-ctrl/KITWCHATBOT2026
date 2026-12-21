@@ -1,1 +1,1 @@
-``python import streamlit as st st.title("KITSW College Chatbot") st.write("Ask about admissions, courses, fees, placements, hostel, transport, location ,facilities.")
+``python import streamlit as st st.title("KITSW College Chatbot") st.write("Ask about admissions, courses, fees, placements, hostel, transport ,facilities.")
